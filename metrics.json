@@ -1,0 +1,149 @@
+{
+  "dataset": "UCI 697 Predict Students' Dropout and Academic Success",
+  "n_rows": 4424,
+  "n_features_raw": 36,
+  "n_features_model": 238,
+  "class_counts": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "test_rows": 1106,
+  "logistic_regression": {
+    "model": "Logistic regression (baseline)",
+    "accuracy": 0.7179023508137432,
+    "roc_auc_dropout": 0.8910710601826672,
+    "roc_auc_per_class": {
+      "Dropout": 0.8910710601826672,
+      "Enrolled": 0.7865124963294975,
+      "Graduate": 0.901287736095851
+    },
+    "precision_dropout": 0.8051948051948052,
+    "recall_dropout": 0.6985915492957746,
+    "f1_dropout": 0.7481146304675717,
+    "precision_enrolled": 0.4107744107744108,
+    "recall_enrolled": 0.6130653266331658,
+    "precision_graduate": 0.846307385229541,
+    "recall_graduate": 0.7681159420289855,
+    "confusion_matrix": [
+      [
+        248,
+        73,
+        34
+      ],
+      [
+        34,
+        122,
+        43
+      ],
+      [
+        26,
+        102,
+        424
+      ]
+    ],
+    "classes": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ]
+  },
+  "random_forest": {
+    "model": "Random forest",
+    "accuracy": 0.7495479204339964,
+    "roc_auc_dropout": 0.9006995367678776,
+    "roc_auc_per_class": {
+      "Dropout": 0.9006995367678776,
+      "Enrolled": 0.8226856443186163,
+      "Graduate": 0.9225265526081724
+    },
+    "precision_dropout": 0.8116883116883117,
+    "recall_dropout": 0.704225352112676,
+    "f1_dropout": 0.7541478129713424,
+    "precision_enrolled": 0.4645669291338583,
+    "recall_enrolled": 0.592964824120603,
+    "precision_graduate": 0.8474264705882353,
+    "recall_graduate": 0.8351449275362319,
+    "confusion_matrix": [
+      [
+        250,
+        64,
+        41
+      ],
+      [
+        39,
+        118,
+        42
+      ],
+      [
+        19,
+        72,
+        461
+      ]
+    ],
+    "classes": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ]
+  },
+  "random_forest_first_semester_only": {
+    "model": "Random forest, first semester only",
+    "accuracy": 0.7160940325497287,
+    "roc_auc_dropout": 0.878081806417734,
+    "roc_auc_per_class": {
+      "Dropout": 0.878081806417734,
+      "Enrolled": 0.7876261129240468,
+      "Graduate": 0.8973702453827238
+    },
+    "precision_dropout": 0.7401812688821753,
+    "recall_dropout": 0.6901408450704225,
+    "f1_dropout": 0.7142857142857143,
+    "precision_enrolled": 0.4311111111111111,
+    "recall_enrolled": 0.48743718592964824,
+    "precision_graduate": 0.8181818181818182,
+    "recall_graduate": 0.8152173913043478,
+    "confusion_matrix": [
+      [
+        245,
+        57,
+        53
+      ],
+      [
+        55,
+        97,
+        47
+      ],
+      [
+        31,
+        71,
+        450
+      ]
+    ],
+    "classes": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ]
+  },
+  "risk_model": {
+    "roc_auc": 0.8980176665853978,
+    "base_rate_test": 0.3209764918625678,
+    "dropout_rate_top100": 0.99,
+    "dropout_rate_top200": 0.92
+  },
+  "top_features": {
+    "Curricular units 2nd sem (approved)": 0.15488487020663125,
+    "Curricular units 2nd sem (grade)": 0.11321341510399238,
+    "Curricular units 1st sem (approved)": 0.09591259475835041,
+    "Curricular units 1st sem (grade)": 0.07262334603045989,
+    "Curricular units 2nd sem (evaluations)": 0.054280545687777695,
+    "Tuition fees up to date": 0.05112047125211788,
+    "Curricular units 1st sem (evaluations)": 0.045351722653527875,
+    "Age at enrollment": 0.03738869001965843,
+    "Admission grade": 0.03008885502169544,
+    "Previous qualification (grade)": 0.02566406888628409,
+    "Curricular units 2nd sem (enrolled)": 0.02403152784534189,
+    "Scholarship holder": 0.022931854685889378
+  }
+}
