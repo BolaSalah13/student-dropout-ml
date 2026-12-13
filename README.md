@@ -7,7 +7,6 @@ This is a machine learning project on real data from a higher-education institut
 enrolled, graduated). The notebook trains and evaluates two models, reports honest numbers, and ends
 with the factors that actually drive the risk.
 
-![Outcome of the 4,424 students](figures/01_target_distribution.png)
 
 ## The problem, in plain words
 
@@ -93,9 +92,7 @@ Per class, random forest:
 | Enrolled | 0.465 | 0.593 | Weakest class: these students look like graduates so far |
 | Graduate | 0.847 | 0.835 | Reliable |
 
-![Confusion matrices](figures/03_confusion_matrices.png)
 
-![ROC curve for the dropout class](figures/04_roc_dropout.png)
 
 ### The worklist version
 
@@ -118,7 +115,6 @@ the honest test of early warning, and it is the one to trust for a real interven
 
 ## What drives the risk
 
-![Top drivers](figures/05_feature_importance.png)
 
 | Rank | Feature | Importance | In plain words |
 |---|---|---|---|
